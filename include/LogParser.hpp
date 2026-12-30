@@ -8,13 +8,6 @@
 class LogParser
 {
 public:
-    virtual ~LogParser() = default;
-    virtual std::optional<LogEvent> parseLine(const std::string &line) const = 0;
-};
-
-class SSHLogParser : public LogParser
-{
-public:
-    std::optional<LogEvent> parseLine(const std::string &line) const override;
+    std::optional<LogEvent> parseLine(const std::string &line) const;
 };
 #endif

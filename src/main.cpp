@@ -15,7 +15,7 @@ int main(int argc, char *argv[])
     }
     try
     {
-        std::unique_ptr<LogParser> parser = std::make_unique<SSHLogParser>();
+        auto parser = std::make_unique<LogParser>();
         std::unique_ptr<DetectionRule> rule_1 = std::make_unique<SudoAbuseRule>();
         std::unique_ptr<DetectionRule> rule_2 = std::make_unique<BruteForceRule>(3);
         Analyzer analyzer(std::move(parser));

@@ -1,7 +1,7 @@
 #include "LogParser.hpp"
 #include <regex>
 
-std::optional<LogEvent> SSHLogParser::parseLine(const std::string &line) const
+std::optional<LogEvent> LogParser::parseLine(const std::string &line) const
 {
     if (line.empty())
         return std::nullopt;
